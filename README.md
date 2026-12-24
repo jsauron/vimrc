@@ -11,3 +11,5 @@ My Vim configuration files.
 git clone https://github.com/jsauron/vimrc.git
 cp vimrc/vimrc_version2 ~/.vimrc
 ```
+
+<p align="center">Made with 🤍 by Jeanne Sauron</p>
